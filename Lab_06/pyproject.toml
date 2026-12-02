@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=70", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "student-manager"
+version = "0.6.2"
+requires-python = ">=3.11"
+description = "Professional Python Lab06, scientific experiments, variant 15"
+readme = "README.md"
+authors = [{name = "Піхоцький Павло"}]
+dependencies = ["PyYAML>=6.0,<7"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "pytest-cov>=5,<8", "mypy>=1.10,<2", "pytest-asyncio>=0.23,<2"]
+
+[project.scripts]
+student-manager = "student_manager.main:main"
+experiments = "student_manager.main:main"
+experiments-lab02 = "student_manager.lab02.main:main"
+experiments-lab03 = "student_manager.lab03.main:main"
+experiments-lab04 = "student_manager.lab04.main:main"
+experiments-lab05 = "student_manager.lab05.main:main"
+experiments-lab06 = "student_manager.lab06.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = ["-ra", "--strict-markers"]
+markers = ["integration: integration tests for the scientific experiment project"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+warn_unused_ignores = true
+warn_return_any = true
+mypy_path = "src"
+pretty = true
