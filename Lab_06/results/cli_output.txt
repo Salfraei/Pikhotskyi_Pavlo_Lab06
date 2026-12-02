@@ -1,0 +1,5 @@
+ЛАБОРАТОРНА РОБОТА №6 / ВАРІАНТ №15
+Усього: 10; коректних: 7; некоректних: 3; експортовано: 7
+Статистика: {"count": 7, "average": 36.800000000000004, "minimum": 0.0, "maximum": 101.3}
+Статистика за параметрами: {"pressure [kPa]": {"count": 2, "average": 101.05, "minimum": 100.8, "maximum": 101.3}, "temperature [C]": {"count": 3, "average": 15.166666666666666, "minimum": 0.0, "maximum": 23.1}, "voltage [V]": {"count": 2, "average": 5.0, "minimum": 4.95, "maximum": 5.05}}
+Вихідний JSON: /mnt/data/Lab06_VERIFIED_2026/Lab_06/output/experiments_lab06.json

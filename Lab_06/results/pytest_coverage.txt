@@ -1,0 +1,23 @@
+........................................................................ [ 25%]
+........................................................................ [ 51%]
+........................................................................ [ 77%]
+................................................................         [100%]
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.13.5-final-0 ________________
+
+Name                                        Stmts   Miss Branch BrPart  Cover   Missing
+---------------------------------------------------------------------------------------
+src/student_manager/lab06/__init__.py           0      0      0      0   100%
+src/student_manager/lab06/async_source.py      12      0      2      0   100%
+src/student_manager/lab06/classifier.py         6      0      4      0   100%
+src/student_manager/lab06/config.py            54      0     18      0   100%
+src/student_manager/lab06/exceptions.py        10      0      0      0   100%
+src/student_manager/lab06/main.py              31      1      2      1    94%   35
+src/student_manager/lab06/models.py            64      0     16      0   100%
+src/student_manager/lab06/services.py          44      0      6      0   100%
+src/student_manager/lab06/storage.py           93      0     22      0   100%
+---------------------------------------------------------------------------------------
+TOTAL                                         314      1     70      1    99%
+Coverage HTML written to dir results/htmlcov
+Coverage JSON written to file results/coverage.json
+280 passed in 1.31s

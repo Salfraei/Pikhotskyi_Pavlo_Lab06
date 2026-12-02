@@ -1,0 +1,13 @@
+﻿Area,Normal case,Error / boundary,Pytest tool,Test source
+Models,"valid Researcher, Experiment, Measurement","empty name, invalid ID, NaN/Inf","pytest.raises, parametrize, approx",tests/unit/test_models.py
+Statistics,"average, min/max, grouping","empty series, boundary values","fixture, approx",tests/unit/test_models.py
+Repository,add/get/list,"duplicate ID, missing record","fake, Mock, assert_called_once_with",tests/unit/test_services.py
+Strategy/Exporter,publish summary,dependency failure,"Mock, return_value, side_effect",tests/unit/test_services.py
+Async source,fetch numeric value,"invalid response, external failure","AsyncMock, pytest-asyncio",tests/unit/test_services.py
+CSV import,parse rows and stream,"bad header, invalid numeric, missing file","tmp_path, pytest.raises",tests/unit/test_storage.py
+JSON export,"serialize records, atomic write","write exception, rollback","tmp_path, monkeypatch, Mock",tests/unit/test_storage.py
+Configuration,"read YAML, override env","invalid YAML, bad env","monkeypatch, parametrize",tests/unit/test_config.py
+Full pipeline,CSV → validation → repo → JSON,"strict stops, tolerant continues","integration, tmp_path",tests/integration/test_pipeline.py
+CLI,"success print, JSON output","missing config, strict bad record","monkeypatch, capsys",tests/integration/test_pipeline.py
+Classifier,low/medium/high thresholds,"0, 59.99, 60, 89.99, 90",pytest.mark.parametrize,tests/unit/test_classification.py
+Regression,Lab01-Lab05 methods,invalid inputs and boundary,pytest,tests/test_*.py
